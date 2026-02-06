@@ -1,4 +1,8 @@
 #! /usr/bin/env kotlin
 
-println("Quack!")
+fun meow(msg : () -> String) {
+    println(msg())
+}
 
+println("Quack!")
+meow { "Meow?" }
