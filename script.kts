@@ -5,6 +5,4 @@ function meow() {
     echo $msg
 }
 
-meow "Quack!"
-meow "Meow?"
-meow "..."
+meow "Meow!"
