@@ -5,6 +5,6 @@ function meow() {
     echo $msg
 }
 
-meow "Quack!"
-meow "Meow?"
-meow "..."
+println("Quack!")
+meow { "Meow?" }
+meow { "Meow!" }
