@@ -1,3 +1,9 @@
-# PTA-2026-Template
+# PTA-2026
 
-Add information here..
+Vladimir Pyshkin
+
+B05-532
+
+2026 2 semester
+
+System programming and applied mathematics
