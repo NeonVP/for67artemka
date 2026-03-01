@@ -1,0 +1,11 @@
+#!/bin/sh
+
+commit_msg_file=$1
+commit_msg=$(cat "$commit_msg_file")
+
+regex="^\[ (ADD|FIX|DEL) \] [a-zA-Z0-9 ]+$"
+
+if ! echo "$commit_msg" | grep -qE "$regex"; then
+    echo "ERROR: Invalid commit message format!"
+    exit 1
+fi
