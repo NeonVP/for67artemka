@@ -1,0 +1,6 @@
+[submodule "koshchei"]
+	path = koshchei
+	url = https://gitlab.com/noxus-voidus/koshej.git
+[submodule "oak/hare"]
+	path = oak/hare
+	url = https://gitlab.com/atpd/progtech/tech-tasks/modules/hare.git
